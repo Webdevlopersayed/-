@@ -1,7 +1,7 @@
 {
-  "name": "madrasa-app",
+  "name": "debidwarqawmi",
   "version": "1.0.1",
-  "description": "মদিনাতুল উলুম ম্যানেজমেন্ট",
+  "description": "দেবিদ্বার কওমী মাদরাসা",
   "author": "Abusayed",
   "main": "main.js",
   "scripts": {
@@ -13,8 +13,8 @@
     "electron-builder": "^24.13.3"
   },
   "build": {
-    "appId": "com.madrasa.app",
-    "productName": "Madinatul Ulum",
+    "appId": "com.debidwarqawmi.app",
+    "productName": "Debidwar Dawmi",
     "files": ["main.js", "index.html", "logo.png"],
     "extraResources": [
       { "from": "icon.ico", "to": "icon.ico" }
@@ -31,7 +31,7 @@
       "runAfterFinish": true,
       "installerIcon": "icon.ico",
       "uninstallerIcon": "icon.ico",
-      "shortcutName": "Madinatul Ulum"
+      "shortcutName": "Debidwar Qawmi"
     }
   }
 }
