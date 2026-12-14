@@ -1,11 +1,11 @@
 const { app, BrowserWindow, dialog, shell } = require('electron');
 const path = require('path');
 
-const APP_TITLE = 'মদিনাতুল উলুম';
-const PARTITION = 'persist:madrasa';
+const APP_TITLE = 'দেবিদ্বার কওমী মাদরাসা';
+const PARTITION = 'persist:debidwarqawmi';
 
 // টাস্কবারে সঠিক আইকন দেখানোর জন্য
-app.setAppUserModelId('com.madrasa.app');
+app.setAppUserModelId('com.debidwarqawmi.app');
 
 // প্যাকেজ করা অ্যাপে আইকন resources ফোল্ডারে থাকে
 const ICON_PATH = app.isPackaged
